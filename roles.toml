@@ -70,9 +70,9 @@ tab_active_border = "accent"
 
 # Shape tokens: plain CSS values, referenced in templates as {{@name}}.
 [shape]
-radius        = "9px"     # buttons, entries, rows
-radius_large  = "12px"    # menus, popovers, cards
-radius_window = "12px"    # top corners of client-side decorated windows
+radius        = "10px"    # buttons, entries, rows
+radius_large  = "10px"    # menus, popovers, cards
+radius_window = "10px"    # top corners of client-side decorated windows
 control_pad   = "5px 10px"
 divider_opacity = "0%"    # libadwaita separators; keep in step with the divider role
 
